@@ -1,0 +1,142 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+img {
+    width: 22rem;
+    border-radius: 2rem;
+}
+#cont1{
+    border-radius: 2rem;
+    display: grid;
+    grid-template-columns: 22rem 1fr;
+    gap: 2rem;
+    grid-template-areas: "zdj box1" "zdj box2";
+}
+#bio{
+    font-size: 2rem;
+}
+.szare{
+    background-color: rgb(36, 36, 36);
+    border-radius: 2rem;
+    padding: 1rem;
+    align-items: center;
+    font-size: 1.1rem;
+}
+.pasek{
+    display: grid;
+    grid-template-columns: auto 1fr 1fr 1fr;
+    gap: 1rem;
+    padding-inline: 2rem;
+}
+.pasek.info{
+    justify-items: center;
+    font-size: 3rem;
+}
+.pasek.info p{
+    margin: 0px
+}
+#sch{
+    font-size: 1.5rem;
+}
+.titel{
+    font-size: 2rem;
+    border-right: gray solid 0.15rem;
+    text-align: center;
+    padding-right: 1rem;
+}
+#cont2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+.cont3{
+    display: grid;
+    grid-template-columns: auto auto;
+    border-bottom: gray solid 0.15rem ;
+    padding-inline: 1rem;
+}
+.cont3 section p{
+    margin-top: 0px;
+    margin-bottom: 2rem;
+}
+.cont3 section h1{
+    margin-bottom: 0.8rem ;
+}
+
+.data{
+    border-radius: 1rem;
+    background-color: black;
+    color: rgb(149, 149, 149);
+    font-size: 1.3rem;
+    height: 4rem;
+    padding-inline: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.data a {
+    color: rgb(149, 149, 149);
+}
+.data.krotszol{
+    height: 3.3rem;
+}
+.prawo{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.siwe{
+    color: gray;
+}
+.cont4{
+    display: flex;
+    gap: 2rem
+}
+.cont5{
+    display: grid;
+    gap: 2rem;
+    grid-template-columns:55vw;
+}
+#kontakt{
+    display: grid;
+    grid-template-columns: auto repeat(4, 1fr);
+    gap: 1rem;
+}
+#absch{
+    border: none;
+}
+#ai{
+    background-color: rgb(119, 30, 30);
+    color: rgb(255, 153, 0);
+}
+#ps{
+    background-color: rgb(42, 42, 255);
+    color: rgb(125, 125, 255);
+}
+#id{
+    background-color: rgb(255, 34, 71);
+    color: rgb(255, 142, 160);
+}
+#ae, #pr{
+    background-color: blue;
+    color: rgb(73, 146, 255);
+}
+#kw{
+    background-color: rgb(255, 191, 0);
+    color: chocolate;
+}
+.ikonki{
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
